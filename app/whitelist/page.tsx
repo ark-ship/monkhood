@@ -78,14 +78,14 @@ export default function Whitelist() {
       <div className="flex flex-col items-center mt-12 md:mt-20 mb-20">
         <div className="text-center mb-10">
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 uppercase tracking-widest">
-            [ MONKHOOD INITIATION ]
+            [ MONKHOOD WHITELIST ]
           </h1>
         </div>
         <div className="w-full max-w-xl pixel-card p-12 text-center border-red-500">
           <div className="text-6xl mb-6 text-red-500 font-bold">X</div>
           <h2 className="text-3xl text-white mb-4 uppercase tracking-wide">ACCESS DENIED</h2>
           <p className="text-xl text-gray-400 font-mono">
-            DEVICE ALREADY REGISTERED IN THE DATABASE. ONE ENTRY PER USER.
+            DEVICE ALREADY REGISTERED. ONE ENTRY PER USER.
           </p>
         </div>
       </div>
@@ -97,10 +97,10 @@ export default function Whitelist() {
       
       <div className="text-center mb-10">
         <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 uppercase tracking-widest">
-          [ MONKHOOD INITIATION ]
+          [ MONKHOOD WHITELIST ]
         </h1>
         <p className="text-xl text-gray-400 max-w-xl mx-auto leading-relaxed">
-          {step === 'tasks' ? "Complete the protocol to unlock the sanctuary gates." : "The gates are open. Submit your credentials below."}
+          {step === 'tasks' ? "Complete Tasks to Submit your Application." : "Submit your credentials below."}
         </p>
       </div>
 
@@ -161,7 +161,7 @@ export default function Whitelist() {
 
             </div>
             <button onClick={() => setStep('form')} disabled={!allTasksDone} className={`w-full text-2xl py-4 uppercase font-bold pixel-shadow-sm transition-all ${allTasksDone ? 'bg-[#d4f90b] text-black hover:bg-white cursor-pointer' : 'bg-[#333] text-gray-500 cursor-not-allowed border border-[#444]'}`}>
-              {allTasksDone ? 'ACCESS INITIATION FORM' : 'AWAITING CLEARANCE...'}
+              {allTasksDone ? 'ACCESS WHITELIST FORM' : 'AWAITING CLEARANCE...'}
             </button>
           </div>
         )}
@@ -212,7 +212,7 @@ export default function Whitelist() {
               </div>
 
               <button type="submit" disabled={status === 'submitting'} className="w-full mt-6 bg-[#d4f90b] text-black text-2xl py-4 uppercase font-bold pixel-shadow-sm transition-all hover:bg-white flex justify-center items-center gap-3">
-                {status === 'submitting' ? <><span className="animate-spin">[*]</span> SUBMITTING...</> : 'SUBMIT CREDENTIALS'}
+                {status === 'submitting' ? <><span className="animate-spin">[*]</span> SUBMITTING...</> : 'SUBMIT WHITELIST'}
               </button>
             </form>
           </div>
