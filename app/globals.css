@@ -1,26 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #050505;
+  color: #e5e5e5;
+  /* Latar belakang radial biar ga flat hitam doang */
+  background-image: radial-gradient(circle at 50% -20%, #1a1f02 0%, #050505 40%);
+  background-attachment: fixed;
 }
+
+.font-pixel {
+  font-family: 'VT323', monospace;
+  letter-spacing: 0.05em;
+}
+
+/* Efek Layar CRT Tipis */
+.crt-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  background-size: 100% 4px, 3px 100%;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.3;
+}
+
+/* Kartu Premium Retro */
+.pixel-card {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid #222;
+  transition: all 0.2s ease-in-out;
+}
+
+.pixel-card:hover {
+  border-color: #d4f90b;
+  box-shadow: 4px 4px 0px 0px #d4f90b;
+  transform: translate(-2px, -2px);
+}
+
+/* Tombol Elegan */
+.btn-pixel {
+  background: transparent;
+  border: 1px solid #d4f90b;
+  color: #d4f90b;
+  transition: all 0.2s;
+}
+
+.btn-pixel:hover {
+  background: #d4f90b;
+  color: #000;
+  box-shadow: 0 0 15px rgba(212, 249, 11, 0.4);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #050505; }
+::-webkit-scrollbar-thumb { background: #333; }
+::-webkit-scrollbar-thumb:hover { background: #d4f90b; }
