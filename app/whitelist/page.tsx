@@ -132,7 +132,7 @@ export default function Whitelist() {
               <div className={`flex flex-col md:flex-row items-start md:items-center justify-between gap-4 p-4 border transition-colors ${taskStatus.likeRt === 'done' ? 'border-[#d4f90b] bg-[#d4f90b]/5' : 'border-[#333] bg-black/50'}`}>
                 <div className="text-white">2. Like & RT Pinned Tweet</div>
                 <button 
-                  onClick={() => handleTaskClick('likeRt', 'https://x.com/MonkHood_')}
+                  onClick={() => handleTaskClick('likeRt', 'https://x.com/MonkHood_/status/2076558715155595736?s=20')}
                   disabled={taskStatus.likeRt === 'done' || taskStatus.likeRt === 'loading'}
                   className={`w-full md:w-40 py-2 uppercase font-bold text-sm tracking-widest border transition-all ${
                     taskStatus.likeRt === 'done' ? 'border-[#d4f90b] text-[#d4f90b] bg-transparent cursor-default' : 
@@ -147,7 +147,7 @@ export default function Whitelist() {
               <div className={`flex flex-col md:flex-row items-start md:items-center justify-between gap-4 p-4 border transition-colors ${taskStatus.tag === 'done' ? 'border-[#d4f90b] bg-[#d4f90b]/5' : 'border-[#333] bg-black/50'}`}>
                 <div className="text-white">3. Reply & Tag 3 Frens</div>
                 <button 
-                  onClick={() => handleTaskClick('tag', 'https://x.com/MonkHood_')}
+                  onClick={() => handleTaskClick('tag', 'https://x.com/MonkHood_/status/2076558715155595736?s=20')}
                   disabled={taskStatus.tag === 'done' || taskStatus.tag === 'loading'}
                   className={`w-full md:w-40 py-2 uppercase font-bold text-sm tracking-widest border transition-all ${
                     taskStatus.tag === 'done' ? 'border-[#d4f90b] text-[#d4f90b] bg-transparent cursor-default' : 
